@@ -1,0 +1,20 @@
+PASS  compose up --wait
+PASS  all compose services healthy or exited 0
+PASS  published port from WSL
+PASS  published port from Windows
+PASS  postgres reachable on published port 5432
+PASS  compose logs
+PASS  compose down -v
+PASS  logs
+PASS  exec
+PASS  exec -it (pty)
+PASS  cp host to container
+PASS  cp container to host
+PASS  stats --no-stream
+PASS  inspect
+PASS  events
+PASS  restart policy (unless-stopped) accepted
+PASS  buildx build with cache mount
+PASS  restore tar into a volume
+PASS  restored postgres starts and has tables
+PASS  /var/run/docker.sock answers with this engine

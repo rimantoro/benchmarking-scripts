@@ -1,0 +1,45 @@
+date,engine,metric,n,median,p95,min,max,unit,note
+2026-12-29T10:55:56+07:00,docker,idle_rss,10,130.7,130.7,130.7,130.7,MB,other_running=0
+2026-12-29T10:56:26+07:00,docker,idle_cpu,1,0.13,0.13,0.13,0.13,pct_one_core,other_running=0
+2026-12-29T10:56:38+07:00,docker,rss_per_container_engine,1,11.7,11.7,11.7,11.7,MB,other_running=0
+2026-12-29T10:56:38+07:00,docker,mem_per_container_total,1,6,6,6,6,MB,other_running=0
+2026-12-29T10:56:55+07:00,docker,rss_after_cleanup,5,140.1,140.1,140.1,140.1,MB,other_running=0
+2026-12-29T10:57:14+07:00,docker,run_rm,30,472,967,408,1017,ms,
+2026-12-29T10:57:36+07:00,docker,create,30,134,244,108,426,ms,
+2026-12-29T10:57:36+07:00,docker,start,30,178.5,227,156,245,ms,
+2026-12-29T10:57:36+07:00,docker,stop,30,245.5,323,188,414,ms,
+2026-12-29T10:57:36+07:00,docker,rm,30,68,110,54,116,ms,
+2026-12-29T10:57:38+07:00,docker,exec,30,66,86,61,93,ms,
+2026-12-29T10:58:14+07:00,docker,parallel_run_rm_20,5,4275,4525,4064,4525,ms,
+2026-12-29T10:58:41+07:00,docker,pull,3,8809,8845,8777,8845,ms,python:3.13-slim
+2026-12-29T11:00:19+07:00,docker,build_cold,3,29426,43233,24895,43233,ms,
+2026-12-29T11:00:31+07:00,docker,build_warm,5,2838,3740,572,3740,ms,one source line changed
+2026-12-29T11:01:33+07:00,docker,cpu_events_per_s,3,13853.37,14004.53,13807.48,14004.53,events/s,
+2026-12-29T11:02:02+07:00,docker,fio_layer_randread4k,1,2686.37,2686.37,2686.37,2686.37,iops,
+2026-12-29T11:02:24+07:00,docker,fio_layer_randwrite4k,1,2747.94,2747.94,2747.94,2747.94,iops,
+2026-12-29T11:03:03+07:00,docker,fio_layer_seqread1m,1,408.73,408.73,408.73,408.73,iops,
+2026-12-29T11:03:24+07:00,docker,fio_layer_seqwrite1m,1,92,92,92,92,iops,
+2026-12-29T11:03:54+07:00,docker,fio_volume_randread4k,1,1932,1932,1932,1932,iops,
+2026-12-29T11:04:15+07:00,docker,fio_volume_randwrite4k,1,4204.89,4204.89,4204.89,4204.89,iops,
+2026-12-29T11:04:36+07:00,docker,fio_volume_seqread1m,1,108.31,108.31,108.31,108.31,iops,
+2026-12-29T11:04:57+07:00,docker,fio_volume_seqwrite1m,1,225.7,225.7,225.7,225.7,iops,
+2026-12-29T11:05:21+07:00,docker,fio_bind_randread4k,1,4333.73,4333.73,4333.73,4333.73,iops,
+2026-12-29T11:05:42+07:00,docker,fio_bind_randwrite4k,1,4736.56,4736.56,4736.56,4736.56,iops,
+2026-12-29T11:06:03+07:00,docker,fio_bind_seqread1m,1,112.17,112.17,112.17,112.17,iops,
+2026-12-29T11:06:24+07:00,docker,fio_bind_seqwrite1m,1,162.04,162.04,162.04,162.04,iops,
+2026-12-29T11:09:50+07:00,docker,pgbench_tps,3,912.14,1224.12,649.16,1224.12,tps,scale 50 c8 j4
+2026-12-29T11:10:25+07:00,docker,net_published_port,3,12.6,13.08,11.77,13.08,Gbit/s,
+2026-12-29T11:10:57+07:00,docker,net_container_to_container,3,42.71,42.76,42.66,42.76,Gbit/s,
+2026-12-29T12:31:14+07:00,docker,engine_cold_start,10,1453,1510,1303,1510,ms,systemctl start to API ready
+2026-12-29T13:08:01+07:00,docker,fio3_layer_randread4k,3,1810.26,1852.11,1737.21,1852.11,iops,x3
+2026-12-29T13:09:07+07:00,docker,fio3_layer_randwrite4k,3,2896.16,3015.28,174.43,3015.28,iops,x3
+2026-12-29T13:11:26+07:00,docker,fio3_layer_seqread1m,3,357.76,365.73,352.91,365.73,iops,x3
+2026-12-29T13:12:30+07:00,docker,fio3_layer_seqwrite1m,3,146.24,153.96,108.75,153.96,iops,x3
+2026-12-29T13:13:37+07:00,docker,fio3_volume_randread4k,3,1917.45,1943.3,1836.61,1943.3,iops,x3
+2026-12-29T13:14:40+07:00,docker,fio3_volume_randwrite4k,3,3363.64,5095.6,2760.07,5095.6,iops,x3
+2026-12-29T13:15:42+07:00,docker,fio3_volume_seqread1m,3,106.16,157.01,98.89,157.01,iops,x3
+2026-12-29T13:16:45+07:00,docker,fio3_volume_seqwrite1m,3,149.29,164.89,101.84,164.89,iops,x3
+2026-12-29T13:17:54+07:00,docker,fio3_bind_randread4k,3,1802.41,1811.11,1759.36,1811.11,iops,x3
+2026-12-29T13:18:57+07:00,docker,fio3_bind_randwrite4k,3,4076.9,5574.92,3286.34,5574.92,iops,x3
+2026-12-29T13:19:59+07:00,docker,fio3_bind_seqread1m,3,145.09,146.26,88.03,146.26,iops,x3
+2026-12-29T13:21:06+07:00,docker,fio3_bind_seqwrite1m,3,87.3,106.99,23.82,106.99,iops,x3

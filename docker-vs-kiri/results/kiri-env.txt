@@ -1,0 +1,66 @@
+Tue Dec 29 12:32:00 +07 2026
+6.18.58.1-microsoft-standard-WSL2
+Client: Docker Engine - Community
+ Version:           29.9.1
+ API version:       1.48 (downgraded from 1.56)
+ Go version:        go1.26.9
+ Git commit:        dfc520d
+ Built:             Wed Oct 14 18:32:35 2026
+ OS/Arch:           linux/amd64
+ Context:           default
+
+Server: Kiri
+ Engine:
+  Version:          28.0.0
+  API version:      1.48 (minimum version 1.24)
+  Go version:       n/a (Rust)
+  Git commit:       
+  Built:            
+  OS/Arch:          linux/amd64
+  Experimental:     
+ Kiri:
+  Version:          0.3.4
+Client: Docker Engine - Community
+ Version:    29.9.1
+ Context:    default
+ Debug Mode: false
+ Plugins:
+  buildx: Docker Buildx (Docker Inc.)
+    Version:  v0.38.0
+    Path:     /usr/libexec/docker/cli-plugins/docker-buildx
+  compose: Docker Compose (Docker Inc.)
+    Version:  v5.6.0
+    Path:     /usr/libexec/docker/cli-plugins/docker-compose
+
+Server:
+ Containers: 0
+  Running: 0
+  Paused: 0
+  Stopped: 0
+ Images: 0
+ Server Version: 28.0.0
+ Storage Driver: overlayfs
+ Cgroup Driver: cgroupfs
+ Cgroup Version: 2
+ Plugins:
+  Volume: 
+  Network: 
+  Log: 
+ Swarm: 
+  NodeID: 
+  Is Manager: false
+  Node Address: 
+ Runtimes: kiri
+ Default Runtime: kiri
+ Init Binary: 
+ containerd version: 
+ runc version: 
+ init version: 
+ Security Options:
+  seccomp
+   Profile: builtin
+  cgroupns
+6
+               total        used        free      shared  buff/cache   available
+Mem:            7944        2218        1261          28        4684        5725
+Swap:           4096           0        4095

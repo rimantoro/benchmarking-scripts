@@ -1,0 +1,24 @@
+[bench 13:06:16] fio layer randread4k x3
+fio3_layer_randread4k: median=1810.26 p95=1852.11 iops
+[bench 13:08:01] fio layer randwrite4k x3
+fio3_layer_randwrite4k: median=2896.16 p95=3015.28 iops
+[bench 13:09:07] fio layer seqread1m x3
+fio3_layer_seqread1m: median=357.76 p95=365.73 iops
+[bench 13:11:26] fio layer seqwrite1m x3
+fio3_layer_seqwrite1m: median=146.24 p95=153.96 iops
+[bench 13:12:30] fio volume randread4k x3
+fio3_volume_randread4k: median=1917.45 p95=1943.3 iops
+[bench 13:13:37] fio volume randwrite4k x3
+fio3_volume_randwrite4k: median=3363.64 p95=5095.6 iops
+[bench 13:14:40] fio volume seqread1m x3
+fio3_volume_seqread1m: median=106.16 p95=157.01 iops
+[bench 13:15:42] fio volume seqwrite1m x3
+fio3_volume_seqwrite1m: median=149.29 p95=164.89 iops
+[bench 13:16:45] fio bind randread4k x3
+fio3_bind_randread4k: median=1802.41 p95=1811.11 iops
+[bench 13:17:54] fio bind randwrite4k x3
+fio3_bind_randwrite4k: median=4076.9 p95=5574.92 iops
+[bench 13:18:57] fio bind seqread1m x3
+fio3_bind_seqread1m: median=145.09 p95=146.26 iops
+[bench 13:19:59] fio bind seqwrite1m x3
+fio3_bind_seqwrite1m: median=87.3 p95=106.99 iops

@@ -1,0 +1,45 @@
+date,engine,metric,n,median,p95,min,max,unit,note
+2026-12-29T12:31:45+07:00,kiri,engine_cold_start,10,78.5,90,71,90,ms,systemctl start to API ready
+2026-12-29T12:32:10+07:00,kiri,idle_rss,10,10.2,10.2,10.2,10.2,MB,other_running=0
+2026-12-29T12:32:40+07:00,kiri,idle_cpu,1,0,0,0,0,pct_one_core,other_running=0
+2026-12-29T12:32:49+07:00,kiri,rss_per_container_engine,1,1.9,1.9,1.9,1.9,MB,other_running=0
+2026-12-29T12:32:49+07:00,kiri,mem_per_container_total,1,5.5,5.5,5.5,5.5,MB,other_running=0
+2026-12-29T12:33:05+07:00,kiri,rss_after_cleanup,5,19.8,19.8,19.8,19.8,MB,other_running=0
+2026-12-29T12:33:07+07:00,kiri,run_rm,30,51.5,95,42,102,ms,
+2026-12-29T12:33:12+07:00,kiri,create,30,32,37,27,40,ms,
+2026-12-29T12:33:12+07:00,kiri,start,30,38.5,48,32,49,ms,
+2026-12-29T12:33:12+07:00,kiri,stop,30,33,39,31,45,ms,
+2026-12-29T12:33:12+07:00,kiri,rm,30,33,35,28,40,ms,
+2026-12-29T12:33:14+07:00,kiri,exec,30,35,39,28,40,ms,
+2026-12-29T12:33:21+07:00,kiri,parallel_run_rm_20,5,871,1271,861,1271,ms,
+2026-12-29T12:33:43+07:00,kiri,pull,3,6626,8092,6548,8092,ms,python:3.13-slim
+2026-12-29T12:35:21+07:00,kiri,build_cold,3,22246,55700,20289,55700,ms,
+2026-12-29T12:35:29+07:00,kiri,build_warm,5,1235,1423,1206,1423,ms,one source line changed
+2026-12-29T12:36:49+07:00,kiri,cpu_events_per_s,3,14043.73,14051.43,14022.09,14051.43,events/s,
+2026-12-29T12:38:14+07:00,kiri,fio_layer_randread4k,1,2467.73,2467.73,2467.73,2467.73,iops,
+2026-12-29T12:38:35+07:00,kiri,fio_layer_randwrite4k,1,2098.65,2098.65,2098.65,2098.65,iops,
+2026-12-29T12:39:17+07:00,kiri,fio_layer_seqread1m,1,412.51,412.51,412.51,412.51,iops,
+2026-12-29T12:39:38+07:00,kiri,fio_layer_seqwrite1m,1,42.81,42.81,42.81,42.81,iops,
+2026-12-29T12:40:10+07:00,kiri,fio_volume_randread4k,1,2112.6,2112.6,2112.6,2112.6,iops,
+2026-12-29T12:40:30+07:00,kiri,fio_volume_randwrite4k,1,3127.19,3127.19,3127.19,3127.19,iops,
+2026-12-29T12:40:50+07:00,kiri,fio_volume_seqread1m,1,125.77,125.77,125.77,125.77,iops,
+2026-12-29T12:41:11+07:00,kiri,fio_volume_seqwrite1m,1,91.89,91.89,91.89,91.89,iops,
+2026-12-29T12:41:37+07:00,kiri,fio_bind_randread4k,1,1989.5,1989.5,1989.5,1989.5,iops,
+2026-12-29T12:41:57+07:00,kiri,fio_bind_randwrite4k,1,5246.19,5246.19,5246.19,5246.19,iops,
+2026-12-29T12:42:17+07:00,kiri,fio_bind_seqread1m,1,94.81,94.81,94.81,94.81,iops,
+2026-12-29T12:42:38+07:00,kiri,fio_bind_seqwrite1m,1,113.98,113.98,113.98,113.98,iops,
+2026-12-29T12:45:53+07:00,kiri,pgbench_tps,3,1004.85,1122.05,824.73,1122.05,tps,scale 50 c8 j4
+2026-12-29T12:46:28+07:00,kiri,net_published_port,3,12.95,13.37,12.7,13.37,Gbit/s,
+2026-12-29T12:46:58+07:00,kiri,net_container_to_container,3,42.9,43.06,42.84,43.06,Gbit/s,
+2026-12-29T12:51:48+07:00,kiri,fio3_layer_randread4k,3,1904.55,2074.35,1867.36,2074.35,iops,x3
+2026-12-29T12:52:51+07:00,kiri,fio3_layer_randwrite4k,3,1536.12,1930.25,52.92,1930.25,iops,x3
+2026-12-29T12:54:53+07:00,kiri,fio3_layer_seqread1m,3,364.36,381.71,360.76,381.71,iops,x3
+2026-12-29T12:55:55+07:00,kiri,fio3_layer_seqwrite1m,3,116.08,152.23,103.69,152.23,iops,x3
+2026-12-29T12:57:02+07:00,kiri,fio3_volume_randread4k,3,1787.11,1814.61,1771.66,1814.61,iops,x3
+2026-12-29T12:58:03+07:00,kiri,fio3_volume_randwrite4k,3,3750.81,5335.08,3088.2,5335.08,iops,x3
+2026-12-29T12:59:04+07:00,kiri,fio3_volume_seqread1m,3,87.44,88.47,87.18,88.47,iops,x3
+2026-12-29T13:00:05+07:00,kiri,fio3_volume_seqwrite1m,3,114.23,171.33,57.3,171.33,iops,x3
+2026-12-29T13:01:16+07:00,kiri,fio3_bind_randread4k,3,1809.96,1849.25,1685.27,1849.25,iops,x3
+2026-12-29T13:02:17+07:00,kiri,fio3_bind_randwrite4k,3,3565.53,4553.82,2467.23,4553.82,iops,x3
+2026-12-29T13:03:19+07:00,kiri,fio3_bind_seqread1m,3,93.66,94.63,93.06,94.63,iops,x3
+2026-12-29T13:04:21+07:00,kiri,fio3_bind_seqwrite1m,3,128.59,131.99,24.1,131.99,iops,x3

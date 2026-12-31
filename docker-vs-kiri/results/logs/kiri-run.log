@@ -1,0 +1,158 @@
+idle_rss: median=10.2 p95=10.2 MB
+idle_cpu: median=0 p95=0 pct_one_core
+3.22: Pulling from library/alpine
+710f3da1112f: Pulling fs layer
+710f3da1112f: Pull complete
+Digest: sha256:49340b346798875b5592e5d420241f2f9cfba5f47e62ebb1446a1b34734e898f
+Status: Downloaded newer image for alpine:3.22
+docker.io/library/alpine:3.22
+rss_per_container_engine: median=1.9 p95=1.9 MB
+mem_per_container_total: median=5.5 p95=5.5 MB
+rss_after_cleanup: median=19.8 p95=19.8 MB
+run_rm: median=51.5 p95=95 ms
+create: median=32 p95=37 ms
+start: median=38.5 p95=48 ms
+stop: median=33 p95=39 ms
+rm: median=33 p95=35 ms
+exec: median=35 p95=39 ms
+parallel_run_rm_20: median=871 p95=1271 ms
+[bench 12:33:21] pull test
+pull: median=6626 p95=8092 ms
+[bench 12:33:43] cold build
+build_cold: median=22246 p95=55700 ms
+[bench 12:35:21] warm build
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 168B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/alpine:3.22
+#2 DONE 0.4s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/5] FROM docker.io/library/alpine:3.22@sha256:49340b346798875b5592e5d420241f2f9cfba5f47e62ebb1446a1b34734e898f
+#4 resolve docker.io/library/alpine:3.22@sha256:49340b346798875b5592e5d420241f2f9cfba5f47e62ebb1446a1b34734e898f 0.1s done
+#4 DONE 0.1s
+
+#5 [internal] load build context
+#5 transferring context: 123B done
+#5 DONE 0.0s
+
+#6 [2/5] RUN apk add --no-cache build-base
+#6 CACHED
+
+#7 [3/5] WORKDIR /src
+#7 CACHED
+
+#8 [4/5] COPY app.c .
+#8 CACHED
+
+#9 [5/5] RUN gcc -O2 -o /usr/local/bin/app app.c
+#9 CACHED
+
+#10 exporting to image
+#10 exporting layers
+#10 exporting layers done
+#10 exporting manifest sha256:1fc63ee7ca00899bf5b00760d71ad3e42bc8a10ad9788d0543ed01650443f9d5 0.0s done
+#10 exporting config sha256:3b9c0afd614c9dbba6be5cf2d969fe826bf98d0217655b86ee15844682fb79d4 0.0s done
+#10 exporting attestation manifest sha256:6ad6984e6be06d2051ab7b483a34c79f55eecbeb7285909c71419463c252dec0 0.1s done
+#10 exporting manifest list sha256:c94546b69875571de0a51b2035903bab557c16e37c983234a60d1e4233ccfdfd
+#10 exporting manifest list sha256:c94546b69875571de0a51b2035903bab557c16e37c983234a60d1e4233ccfdfd 0.1s done
+#10 pushing layers 0.1s done
+#10 pushing manifest for 172.20.0.1:47391/load/78e862a7bda7593121a43c5c2c184efc/image:out@sha256:c94546b69875571de0a51b2035903bab557c16e37c983234a60d1e4233ccfdfd
+#10 pushing manifest for 172.20.0.1:47391/load/78e862a7bda7593121a43c5c2c184efc/image:out@sha256:c94546b69875571de0a51b2035903bab557c16e37c983234a60d1e4233ccfdfd 0.0s done
+#10 DONE 0.3s
+build_warm: median=1235 p95=1423 ms
+[bench 12:35:29] cleanup
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.tools
+#1 transferring dockerfile: 106B done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/alpine:3.22
+#2 DONE 0.4s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/2] FROM docker.io/library/alpine:3.22@sha256:49340b346798875b5592e5d420241f2f9cfba5f47e62ebb1446a1b34734e898f
+#4 resolve docker.io/library/alpine:3.22@sha256:49340b346798875b5592e5d420241f2f9cfba5f47e62ebb1446a1b34734e898f 0.0s done
+#4 CACHED
+
+#5 [2/2] RUN apk add --no-cache fio sysbench iperf3 jq
+#5 0.066 fetch https://dl-cdn.alpinelinux.org/alpine/v3.22/main/x86_64/APKINDEX.tar.gz
+#5 0.460 fetch https://dl-cdn.alpinelinux.org/alpine/v3.22/community/x86_64/APKINDEX.tar.gz
+#5 0.977 (1/10) Installing libaio (0.3.113-r2)
+#5 1.002 (2/10) Installing numactl (2.0.18-r0)
+#5 1.031 (3/10) Installing fio (3.39-r0)
+#5 1.099 (4/10) Installing iperf3 (3.19.1-r0)
+#5 1.159 (5/10) Installing oniguruma (6.9.10-r0)
+#5 1.204 (6/10) Installing jq (1.8.2-r0)
+#5 1.246 (7/10) Installing libgcc (14.2.0-r6)
+#5 1.282 (8/10) Installing luajit (2.1_p20240815-r1)
+#5 1.566 (9/10) Installing mariadb-connector-c (3.3.10-r0)
+#5 1.611 (10/10) Installing sysbench (1.0.20-r3)
+#5 1.656 Executing busybox-1.37.0-r20.trigger
+#5 1.662 OK: 13 MiB in 26 packages
+#5 DONE 1.9s
+
+#6 exporting to image
+#6 exporting layers
+#6 exporting layers 0.2s done
+#6 exporting manifest sha256:c8c604a8d6478b875b3d2f3305688fe9cc5441c60a6158ec323a2de0daa31b54 0.0s done
+#6 exporting config sha256:21e4c86738b4eda22fc4c2990c35a2047e337cc455b1c65ebbfd773cd104617a 0.0s done
+#6 exporting attestation manifest sha256:88823a48d9c27eba4be1ec1792c615b9824b4b807d8bdbb440a67b7fd4c9077d 0.0s done
+#6 exporting manifest list sha256:614f28eb416317b5889a50cee9c6f9ad8c318be1d251486b4423c4c0bd37e415
+#6 exporting manifest list sha256:614f28eb416317b5889a50cee9c6f9ad8c318be1d251486b4423c4c0bd37e415 0.0s done
+#6 pushing layers 0.0s done
+#6 pushing manifest for 172.20.0.1:47391/load/ce812e133bf7b31ba5fbb91054433c03/image:out@sha256:614f28eb416317b5889a50cee9c6f9ad8c318be1d251486b4423c4c0bd37e415 0.0s done
+#6 DONE 0.4s
+17-alpine: Pulling from library/postgres
+da0a1c98e295: Pulling fs layer
+7246a447f5c5: Pulling fs layer
+bb61f8e6075d: Pulling fs layer
+eeddd9e6ccef: Pulling fs layer
+70b1bfeec3f8: Pulling fs layer
+574f973f7101: Pulling fs layer
+213527543bc1: Pulling fs layer
+0acea3ff5eef: Pulling fs layer
+50fae9c942c2: Pulling fs layer
+da0a1c98e295: Pull complete
+574f973f7101: Pull complete
+bb61f8e6075d: Pull complete
+0acea3ff5eef: Pull complete
+7246a447f5c5: Pull complete
+50fae9c942c2: Pull complete
+213527543bc1: Pull complete
+eeddd9e6ccef: Pull complete
+70b1bfeec3f8: Pull complete
+Digest: sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325
+Status: Downloaded newer image for postgres:17-alpine
+docker.io/library/postgres:17-alpine
+[bench 12:35:48] CPU
+cpu_events_per_s: median=14043.73 p95=14051.43 events/s
+[bench 12:36:49] Disk (fio)
+fio_layer_randread4k: median=2467.73 p95=2467.73 iops
+fio_layer_randwrite4k: median=2098.65 p95=2098.65 iops
+fio_layer_seqread1m: median=412.51 p95=412.51 iops
+fio_layer_seqwrite1m: median=42.81 p95=42.81 iops
+fio_volume_randread4k: median=2112.6 p95=2112.6 iops
+fio_volume_randwrite4k: median=3127.19 p95=3127.19 iops
+fio_volume_seqread1m: median=125.77 p95=125.77 iops
+fio_volume_seqwrite1m: median=91.89 p95=91.89 iops
+fio_bind_randread4k: median=1989.5 p95=1989.5 iops
+fio_bind_randwrite4k: median=5246.19 p95=5246.19 iops
+fio_bind_seqread1m: median=94.81 p95=94.81 iops
+fio_bind_seqwrite1m: median=113.98 p95=113.98 iops
+[bench 12:42:38] Postgres (pgbench)
+pgbench_tps: median=1004.85 p95=1122.05 tps
+[bench 12:45:53] Network (iperf3)
+net_published_port: median=12.95 p95=13.37 Gbit/s
+net_container_to_container: median=42.9 p95=43.06 Gbit/s
+[bench 12:46:58] done

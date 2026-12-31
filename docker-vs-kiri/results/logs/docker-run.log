@@ -1,0 +1,118 @@
+idle_rss: median=130.7 p95=130.7 MB
+idle_cpu: median=0.13 p95=0.13 pct_one_core
+rss_per_container_engine: median=11.7 p95=11.7 MB
+mem_per_container_total: median=6 p95=6 MB
+rss_after_cleanup: median=140.1 p95=140.1 MB
+run_rm: median=472 p95=967 ms
+create: median=134 p95=244 ms
+start: median=178.5 p95=227 ms
+stop: median=245.5 p95=323 ms
+rm: median=68 p95=110 ms
+exec: median=66 p95=86 ms
+parallel_run_rm_20: median=4275 p95=4525 ms
+[bench 10:58:14] pull test
+pull: median=8809 p95=8845 ms
+[bench 10:58:41] cold build
+build_cold: median=29426 p95=43233 ms
+[bench 11:00:19] warm build
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 DONE 0.0s
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 168B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/alpine:3.22
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 DONE 0.0s
+
+#5 [1/5] FROM docker.io/library/alpine:3.22@sha256:49340b346798875b5592e5d420241f2f9cfba5f47e62ebb1446a1b34734e898f
+#5 resolve docker.io/library/alpine:3.22@sha256:49340b346798875b5592e5d420241f2f9cfba5f47e62ebb1446a1b34734e898f 0.0s done
+#5 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 123B done
+#4 DONE 0.0s
+
+#6 [3/5] WORKDIR /src
+#6 CACHED
+
+#7 [4/5] COPY app.c .
+#7 CACHED
+
+#8 [2/5] RUN apk add --no-cache build-base
+#8 CACHED
+
+#9 [5/5] RUN gcc -O2 -o /usr/local/bin/app app.c
+#9 CACHED
+
+#10 exporting to image
+#10 exporting layers done
+#10 exporting manifest sha256:98c1c286811f93feff4f0f4d0cac83b931603756809e05ca4358bc2ab31ff527 done
+#10 exporting config sha256:58c3cb5e56039ede48b9113cb3138af255b7f5f9b86f45c3db076e75c2c026a3 done
+#10 exporting attestation manifest sha256:1aa1dd25d9a813f47d74f979536960a6c7df8831b5f4660833b66ae4429f8bf1 0.0s done
+#10 exporting manifest list sha256:1d0c9451d4a4084e13ac4b3ba51b1943c24ab34807a36207c6d5e9fe32fa65e5 0.0s done
+#10 naming to docker.io/library/bench-fixture:latest
+#10 naming to docker.io/library/bench-fixture:latest done
+#10 unpacking to docker.io/library/bench-fixture:latest done
+#10 DONE 0.1s
+build_warm: median=2838 p95=3740 ms
+[bench 11:00:31] cleanup
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.tools
+#1 transferring dockerfile: 106B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/alpine:3.22
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/2] FROM docker.io/library/alpine:3.22@sha256:49340b346798875b5592e5d420241f2f9cfba5f47e62ebb1446a1b34734e898f
+#4 resolve docker.io/library/alpine:3.22@sha256:49340b346798875b5592e5d420241f2f9cfba5f47e62ebb1446a1b34734e898f 0.0s done
+#4 DONE 0.0s
+
+#5 [2/2] RUN apk add --no-cache fio sysbench iperf3 jq
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:c3dc7063c848a467362c791ac51116a8c7ef3fb763997efd040d33213be43677 done
+#6 exporting config sha256:e0a4168a0c09670a652c99279ee6023f74b190cce0c53c8cd30cdeca53258d91 done
+#6 exporting attestation manifest sha256:f2ee7e6e823cb9b042138fa9e5f0aca584abf38e67d475e3b340ce112cca41ed 0.0s done
+#6 exporting manifest list sha256:09c23063459b1bbd8a2b15eab65149a5daf6201a3f960219528799a5f86d4b9d 0.0s done
+#6 naming to docker.io/library/bench-tools:latest done
+#6 unpacking to docker.io/library/bench-tools:latest done
+#6 DONE 0.1s
+[bench 11:00:32] CPU
+cpu_events_per_s: median=13853.37 p95=14004.53 events/s
+[bench 11:01:33] Disk (fio)
+fio_layer_randread4k: median=2686.37 p95=2686.37 iops
+fio_layer_randwrite4k: median=2747.94 p95=2747.94 iops
+fio_layer_seqread1m: median=408.73 p95=408.73 iops
+fio_layer_seqwrite1m: median=92 p95=92 iops
+fio_volume_randread4k: median=1932 p95=1932 iops
+fio_volume_randwrite4k: median=4204.89 p95=4204.89 iops
+fio_volume_seqread1m: median=108.31 p95=108.31 iops
+fio_volume_seqwrite1m: median=225.7 p95=225.7 iops
+fio_bind_randread4k: median=4333.73 p95=4333.73 iops
+fio_bind_randwrite4k: median=4736.56 p95=4736.56 iops
+fio_bind_seqread1m: median=112.17 p95=112.17 iops
+fio_bind_seqwrite1m: median=162.04 p95=162.04 iops
+[bench 11:06:24] Postgres (pgbench)
+pgbench_tps: median=912.14 p95=1224.12 tps
+[bench 11:09:52] Network (iperf3)
+net_published_port: median=12.6 p95=13.08 Gbit/s
+net_container_to_container: median=42.71 p95=42.76 Gbit/s
+[bench 11:10:57] done
